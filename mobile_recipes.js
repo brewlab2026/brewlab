@@ -1,8 +1,8 @@
 // Brew Lab export — auto-generated, do not edit manually.
-// Exported: 08-12-2026 10:10:42
+// Exported: 08-17-2026 07:34:00
 
 const exportMeta = {
-  "export_datetime": "08-12-2026 10:10:42",
+  "export_datetime": "08-17-2026 07:34:00",
   "app_version": "1.0.0",
   "db_version": "1.9",
   "schema_version": "1.6"
@@ -1170,7 +1170,7 @@ const recipeData = [
         "carbs_12oz": 14.7,
         "carbs_12oz_unit": "g",
         "observed_color": "",
-        "brew_day_notes": "aged hops toned down - that way if they are better than I think, we don't overshoot the range and if they're not as good, we are still well above the lower end of the range.\nBrewing went as planned; mash temps fairly stable around 150°F, ph 5.2-5.3 (corrected), 13.1B OG; yeast pitched following morning once 64°F reached (oh well).\n• 7/26 Raised fermentation temp to 69°F earlier than planned (had to leave town for 4 days), Tilt = 1030, Refractometer = 1037\n• 7/30 still has a nice head, tilt = 1018, Refractometer = 7.2B = 1014; probably done but we'll leave it be till I get back on Thursday\n• 8/7 - the 3 day cold crash started this morning - can keg on Monday\n• 8/11 - kegged at noon, 6.1B = 1.006, tilt = 1.008-1.009, start burst carbonate at 9PM\n• 8/12 pint size sample from the keg faucet - 6.4B = 1.008-1.009, hydrometer = 1.010",
+        "brew_day_notes": "aged hops toned down - that way if they are better than I think, we don't overshoot the range and if they're not as good, we are still well above the lower end of the range.\nBrewing went as planned; mash temps fairly stable around 150°F, ph 5.2-5.3 (corrected), 13.1B OG; yeast pitched following morning once 64°F reached (oh well).\n• 7/26 Raised fermentation temp to 69°F earlier than planned (had to leave town for 4 days), Tilt = 1030, Refractometer = 1037\n• 7/30 still has a nice head, tilt = 1018, Refractometer = 7.2B = 1014; probably done but we'll leave it be till I get back on Thursday\n• 8/7 - the 3 day cold crash started this morning - can keg on Monday\n• 8/11 - kegged at noon, 6.1B = 1.006, tilt = 1.008-1.009, start burst carbonate at 9PM\n• 8/11 - pint size sample from the keg faucet - 6.4B = 1.008-1.009, hydrometer = 1.010\n• 8/12 - 9PM gas is empty, pressure is low, topped up overnight on 8/15",
         "tasting_notes": "",
         "inventory_applied": true,
         "brew_date_dt": "Jul 21, 2026",
