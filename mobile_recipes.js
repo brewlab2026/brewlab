@@ -1,8 +1,8 @@
 // Brew Lab export — auto-generated, do not edit manually.
-// Exported: 11-06-2026 19:25:11
+// Exported: 11-27-2026 12:08:13
 
 const exportMeta = {
-  "export_datetime": "11-06-2026 19:25:11",
+  "export_datetime": "11-27-2026 12:08:13",
   "app_version": "1.0.0",
   "db_version": "1.9",
   "schema_version": "1.6"
@@ -5649,7 +5649,7 @@ const recipeData = [
     "bitterness_label": "Malt-forward",
     "grain_temp": 68.0,
     "grain_temp_unit": "°F",
-    "water_treatments": "",
+    "water_treatments": "Brun'water - Tropical Stout - Mexican chocolate & orange, target ph 5.45",
     "sparge_amount": 1.0,
     "sparge_amount_unit": "gal",
     "sparge_temp": 170.0,
@@ -5666,19 +5666,19 @@ const recipeData = [
     "carbonation": 2.2,
     "carbonation_unit": "vol CO₂",
     "carbonation_method": "burst carbonate 24 hours in refrigerator, pull PRV, reset pressure to 10 psi to equalize",
-    "strike_volume": 3.38,
+    "strike_volume": 3.18,
     "strike_volume_unit": "gal",
-    "strike_temp": 162.2,
+    "strike_temp": 162.7,
     "strike_temp_unit": "°F",
     "computed_sparge": null,
-    "camden_mash_tablets": 0.17,
+    "camden_mash_tablets": 0.16,
     "camden_mash_grams": 0.1,
     "camden_sparge_tablets": 0.05,
     "camden_sparge_grams": 0.03,
     "notes_label_1": "Design Notes",
-    "notes_1": "Requirement is to use kitchen spices or herbs in a beer. The goal is a session-strength chocolate orange stout. A Mexican chocolate profile was chosen because it a) is more interesting than plain chocolate, b) incorporates more of the required spices, and c) can be deconstructed into its raw elements. The Tropical Stout style was selected because it leans toward fruity and sweet notes, avoiding the harsh roast and bitterness of more traditional stout styles.\r\n• oats for smoothness/silkiness, carafa special III for color\r\n• higher mash temp - more body plus we have to offset the dryness of the sugar\r\n• if it's to much burnt roast flavor, we can mash cap the dark grains in try 2\r\n• ground up chocolate stick goes in the kettle for just enough time to dissolve it well (kettle is a better way to attack the fat content; if we put it in the tincture, the oils have more chance to carry over into the beer) \r\n• orange peel goes in the kettle late to preserve bright fresh flavor\r\n• Mexican chocolate spices (ancho and guajillo chilis, vanilla, cassia cinnamon bark) will be added by a vodka tincture:\r\n  • Prepare in a sanitized jar at least 5 days in advance. taste test along the way, filter out spices when \"done\"\r\n  • Roughly 1-15. inches St. Lucian Cassia bark, crack it into 2 or 3 small pieces.\r\n  • 1/2 of a dried Ancho chili and 1/4 dried Guajillo chili. Stem and seed them, toast the flesh in a dry kitchen pan for 60 seconds until fragrant, then chop into pieces.\r\n  • 1/2 of a whole vanilla bean, sliced open and scraped.\r\n  • 5 to 6 oz of high-proof vodka (just enough to submerge the spices).\r\n• Carbonate to 2.2 volumes - should keep it smooth, let's specialty ingredients shine and avoid carbonic harness, especially with the dark grains",
+    "notes_1": "Requirement is to use kitchen spices or herbs in a beer. The goal is a session-strength chocolate orange stout. A Mexican chocolate profile was chosen because it a) is more interesting than plain chocolate, b) incorporates more of the required spices, and c) can be deconstructed into its raw elements. The Tropical Stout style was selected because it leans toward fruity and sweet notes, avoiding the harsh roast and bitterness of more traditional stout styles.\r\n• oats for smoothness/silkiness, carafa special III for color\r\n• higher mash temp - more body plus we have to offset the dryness of the sugar\r\n• if it's to much burnt roast flavor, we can mash cap the dark grains in try 2\r\n• grated chocolate stick goes in the kettle for just enough time to dissolve it well (kettle is a better way to attack the fat content; if we put it in the tincture, the oils have more chance to carry over into the beer) \r\n• orange peel goes in the kettle late to preserve bright fresh flavor\r\n• Mexican chocolate spices (ancho and guajillo chilis, vanilla, cassia cinnamon bark) will be added by a vodka tincture:\r\n  • Prepare in a sanitized jar at least 5 days in advance. taste test along the way, filter out spices when \"done\"\r\n  • Roughly 1-15. inches St. Lucian Cassia bark, crack it into 2 or 3 small pieces.\r\n  • 1/2 of a dried Ancho chili and 1/4 dried Guajillo chili. Stem and seed them, toast the flesh in a dry kitchen pan for 60 seconds until fragrant, then chop into pieces.\r\n  • 1/2 of a whole vanilla bean, sliced open and scraped.\r\n  • 5 to 6 oz of Smirnoff vodka (just enough to submerge the spices) - using Smirnoff as it's the most tasteless vodka I have\r\n• Carbonate to 2.2 volumes - should keep it smooth, lets specialty ingredients shine and avoid carbonic harness, especially with the dark grains",
     "notes_label_2": "Process Notes",
-    "notes_2": "Test to determine amount of tincture to add then add it carbonated beer (pull PRV valve first then either through gas disconnect with syringe or opening keg); if tincture isn't good, we can always fall back to a chocolate orange stout although we'd need to add some vanilla to smooth out the chocolate and dark grains. ",
+    "notes_2": "Grate chocolate stick before adding to kettle (can chill first if its too soft)\r\n\r\nTest to determine amount of tincture to add then add it carbonated beer (pull PRV valve first then either through gas disconnect with syringe or opening keg); if tincture isn't good, we can always fall back to a chocolate orange stout although we'd need to add some vanilla to smooth out the chocolate and dark grains. \r\n\r\nThe backup vanilla on tincture - 1/2 sliced and scraped vanilla bean in 2-3 oz vodka",
     "notes_date": null,
     "total_grain_lbs": 5.61,
     "total_grain_unit": "lbs",
@@ -5695,9 +5695,9 @@ const recipeData = [
         "time_min": 60.0,
         "time_unit": "min",
         "time_in_minutes": 60.0,
-        "adjustment_gal": 0.0,
+        "adjustment_gal": -0.2,
         "adjustment_unit": "gal",
-        "adj_temp_f": 162.2,
+        "adj_temp_f": 162.7,
         "adj_temp_unit": "°F",
         "adj_temp_over_boiling": false
       }
@@ -5810,6 +5810,34 @@ const recipeData = [
         "attenuation_unit": "%"
       }
     ],
-    "sessions": []
+    "sessions": [
+      {
+        "session_id": 303,
+        "session_date": "Nov 27, 2026",
+        "brew_date": null,
+        "actual_og": null,
+        "actual_fg": null,
+        "actual_abv": null,
+        "actual_abv_unit": "%",
+        "apparent_attenuation": null,
+        "apparent_attenuation_unit": "%",
+        "mash_efficiency": null,
+        "mash_efficiency_unit": "%",
+        "calories_12oz": null,
+        "carbs_12oz": null,
+        "carbs_12oz_unit": "g",
+        "observed_color": "",
+        "brew_day_notes": "The actual tincture measurements, started 7:30 PM, Monday 11/23\n• Main - ancho (4.1g), guajillo (2g), cinnamon (3.5 g), 1/2 vanilla bean, 4 oz Smirnoff triple distilled vodka\n• Vanilla only - 1/2 vanilla bean, 1 oz Smirnoff triple distilled vodka\nWas .3 oz short on chocolate malt so used as an additional .3 oz pale chocolate malt",
+        "tasting_notes": "",
+        "inventory_applied": false,
+        "brew_date_dt": null,
+        "hop_crop_years": "{\"530\": {\"crop_year\": 2025, \"hemisphere\": \"Northern\"}}",
+        "hop_aroma_loss_rate": 0.125,
+        "hop_bittering_loss_rate": 0.085,
+        "hop_aroma_calibration_factor": 1.0,
+        "hop_bittering_calibration_factor": 1.0,
+        "aged_hops": null
+      }
+    ]
   }
 ];
