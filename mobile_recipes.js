@@ -1,8 +1,8 @@
 // Brew Lab export — auto-generated, do not edit manually.
-// Exported: 11-27-2026 12:08:13
+// Exported: 12-13-2026 12:50:41
 
 const exportMeta = {
-  "export_datetime": "11-27-2026 12:08:13",
+  "export_datetime": "12-13-2026 12:50:41",
   "app_version": "1.0.0",
   "db_version": "1.9",
   "schema_version": "1.6"
@@ -4504,7 +4504,7 @@ const recipeData = [
     "bitterness_label": "Malt-forward",
     "grain_temp": 68.0,
     "grain_temp_unit": "°F",
-    "water_treatments": "soft water, Cl:Su at 4:1",
+    "water_treatments": "Brun'water - NEIPA Strata SMASH, mash ph target 3.5",
     "sparge_amount": 1.0,
     "sparge_amount_unit": "gal",
     "sparge_temp": 170.0,
@@ -4521,24 +4521,24 @@ const recipeData = [
     "carbonation": 2.4,
     "carbonation_unit": "vol CO₂",
     "carbonation_method": "",
-    "strike_volume": 3.79,
+    "strike_volume": 3.59,
     "strike_volume_unit": "gal",
-    "strike_temp": 165.3,
+    "strike_temp": 165.8,
     "strike_temp_unit": "°F",
     "computed_sparge": null,
-    "camden_mash_tablets": 0.19,
-    "camden_mash_grams": 0.12,
+    "camden_mash_tablets": 0.18,
+    "camden_mash_grams": 0.11,
     "camden_sparge_tablets": 0.05,
     "camden_sparge_grams": 0.03,
     "notes_label_1": "Design Notes",
-    "notes_1": "Based on BYO's Trillium Congress Street Clone but using up my Strata instead of Galaxy.\r\nPlan for 3 gallon batch size figuring we'll lose an extra quart of wort to all the dry hops in the fermenter.",
+    "notes_1": "Based on BYO's Trillium Congress Street Clone but using up my Strata instead of Galaxy.\r\nPlan for 3 gallon batch size figuring we'll lose an extra quart of wort to all the dry hops in the fermenter.\r\n\r\nWater Profile - per the clone recipe, use soft water and add CaCl:Gypsum at 4:1 ratio to RO water which translate to roughly 3.4:1 CL:Su ratio.\r\n\r\nHops are very old, using up what I have. Adjust whirlpool addition for age. Dry hop will use up what we have.",
     "notes_label_2": "Process Notes",
     "notes_2": "• When the boil is complete, adjust pH to 5.0 with lactic acid, if necessary. \r\n• Within 24 hours of reaching terminal gravity, turn off any temperature control to ensure the yeast stays active and add the dry-hop addition. \r\n• Cold crash after bioconversion is validated via a sensory panel, usually within 48–72 hours. \r\n• Keg and cold condition for at least 14 days (21 days is better). Do not move or disturb the keg. Pour out trub from the faucet every two days starting at day 7 in the keg until no more is pulled through. ",
     "notes_date": null,
     "total_grain_lbs": 8.0,
     "total_grain_unit": "lbs",
     "recipe_mash_strike_ratio_default": 1.2,
-    "recipe_lid_state": "on",
+    "recipe_lid_state": "off",
     "recipe_chill_mode": "kettle",
     "recipe_post_boil_calibration_factor": 1.0,
     "mash_steps": [
@@ -4550,9 +4550,9 @@ const recipeData = [
         "time_min": 60.0,
         "time_unit": "min",
         "time_in_minutes": 60.0,
-        "adjustment_gal": 0.0,
+        "adjustment_gal": -0.2,
         "adjustment_unit": "gal",
-        "adj_temp_f": 165.3,
+        "adj_temp_f": 165.8,
         "adj_temp_unit": "°F",
         "adj_temp_over_boiling": false
       }
@@ -4624,8 +4624,8 @@ const recipeData = [
     "yeast": [
       {
         "name": "Wyeast 1318 — London Ale III",
-        "amount": 1.0,
-        "unit": "Slurry (oz)",
+        "amount": 150.0,
+        "unit": "Cell Count (B)",
         "attenuation": 73.0,
         "attenuation_unit": "%"
       }
@@ -4633,8 +4633,8 @@ const recipeData = [
     "sessions": [
       {
         "session_id": 301,
-        "session_date": "Oct 21, 2026",
-        "brew_date": "10-21-2026",
+        "session_date": "Dec 13, 2026",
+        "brew_date": "12-13-2026",
         "actual_og": null,
         "actual_fg": null,
         "actual_abv": null,
@@ -4650,7 +4650,7 @@ const recipeData = [
         "brew_day_notes": "",
         "tasting_notes": "",
         "inventory_applied": false,
-        "brew_date_dt": "Oct 21, 2026",
+        "brew_date_dt": "Dec 13, 2026",
         "hop_crop_years": "{\"536\": {\"crop_year\": 2021, \"hemisphere\": \"Northern\"}, \"537\": {\"crop_year\": 2021, \"hemisphere\": \"Northern\"}}",
         "hop_aroma_loss_rate": 0.125,
         "hop_bittering_loss_rate": 0.085,
@@ -4666,7 +4666,7 @@ const recipeData = [
             "time_unit": "min",
             "crop_year": 2021,
             "hemisphere": "Northern",
-            "age_years": 5.1,
+            "age_years": 5.3,
             "adjusted_amount": 0.2,
             "status": "adjusted_very_old"
           },
@@ -4679,8 +4679,8 @@ const recipeData = [
             "time_unit": "days",
             "crop_year": 2021,
             "hemisphere": "Northern",
-            "age_years": 5.1,
-            "adjusted_amount": 13.25,
+            "age_years": 5.3,
+            "adjusted_amount": 13.36,
             "status": "adjusted_very_old"
           }
         ]
@@ -5815,21 +5815,21 @@ const recipeData = [
         "session_id": 303,
         "session_date": "Nov 27, 2026",
         "brew_date": null,
-        "actual_og": null,
-        "actual_fg": null,
-        "actual_abv": null,
+        "actual_og": 1.059,
+        "actual_fg": 1.017,
+        "actual_abv": 5.5,
         "actual_abv_unit": "%",
-        "apparent_attenuation": null,
+        "apparent_attenuation": 71.2,
         "apparent_attenuation_unit": "%",
-        "mash_efficiency": null,
+        "mash_efficiency": 65.9,
         "mash_efficiency_unit": "%",
-        "calories_12oz": null,
-        "carbs_12oz": null,
+        "calories_12oz": 200,
+        "carbs_12oz": 21.8,
         "carbs_12oz_unit": "g",
         "observed_color": "",
-        "brew_day_notes": "The actual tincture measurements, started 7:30 PM, Monday 11/23\n• Main - ancho (4.1g), guajillo (2g), cinnamon (3.5 g), 1/2 vanilla bean, 4 oz Smirnoff triple distilled vodka\n• Vanilla only - 1/2 vanilla bean, 1 oz Smirnoff triple distilled vodka\nWas .3 oz short on chocolate malt so used as an additional .3 oz pale chocolate malt",
+        "brew_day_notes": "The actual tincture measurements, started 7:30 PM, Monday 11/23, strained Sunday 11/29 AM, total soak time ~4.5 days\n• Main - ancho (4.1g), guajillo (2g), cinnamon (3.5 g), 1/2 vanilla bean, 4 oz Smirnoff triple distilled vodka\n• Vanilla only - 1/2 vanilla bean, 1 oz Smirnoff triple distilled vodka\nWas .3 oz short on chocolate malt so used as an additional .3 oz pale chocolate malt\n\nBrew day went as expected; ph on target at 5.4-5.5, mash temps reasonably stable but a degree low, volume in fermenter 2.8 gals, OG 14.6B= 1058. tilt 1058\nFG 8.4B = 1017, start cold crash midnight Monday, 12/7",
         "tasting_notes": "",
-        "inventory_applied": false,
+        "inventory_applied": true,
         "brew_date_dt": null,
         "hop_crop_years": "{\"530\": {\"crop_year\": 2025, \"hemisphere\": \"Northern\"}}",
         "hop_aroma_loss_rate": 0.125,
